@@ -7,11 +7,7 @@ import org.hibernate.annotations.CreationTimestamp;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "screen_sessions", indexes = {
-        @Index(name = "idx_ss_device_uuid", columnList = "device_uuid"),
-        @Index(name = "idx_ss_status",      columnList = "status"),
-        @Index(name = "idx_ss_started_at",  columnList = "started_at")
-})
+@Table(name = "screen_sessions")
 @Getter
 @Setter
 @Builder
